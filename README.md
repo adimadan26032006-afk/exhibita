@@ -6,6 +6,9 @@
 [Live Demo](https://exhibita-4rfxytcq.manus.space) · [GitHub Repository](https://github.com/adimadan26032006-afk/exhibita)
 
 ---
+## Demo Video
+
+[Watch EXHIBIT A — Product Walkthrough](https://youtu.be/36u6kliU6-o)
 
 ## Overview
 
