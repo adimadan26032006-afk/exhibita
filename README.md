@@ -8,7 +8,7 @@
 ---
 ## Demo Video
 
-[Watch EXHIBIT A — Product Walkthrough](https://youtu.be/36u6kliU6-o)
+[Watch EXHIBIT A — Product Walkthrough](https://youtu.be/36u6kIiU6-o)
 
 ## Overview
 
