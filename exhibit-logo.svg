@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="EXHIBIT A logo">
+  <rect width="512" height="512" fill="#0b0d0a"/>
+  <path d="M72 72h368v368H72z" fill="none" stroke="#b7ff32" stroke-width="8"/>
+  <text x="256" y="304" text-anchor="middle" fill="#f2f1e9" font-family="Arial, Helvetica, sans-serif" font-size="250" font-weight="900" letter-spacing="-18">A</text>
+  <text x="256" y="395" text-anchor="middle" fill="#b7ff32" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" letter-spacing="5">EXHIBIT</text>
+</svg>
